@@ -1,0 +1,628 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Just Brew — Fresh Coffee &amp; Snacks Menu</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2c36198d3a1f432e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#E8632B',
+        'on-accent': '#262626',
+        'blush': '#F5DCE0',
+        'on-blush': '#250F03',
+        'butter': '#F9E4B7',
+        'on-butter': '#250F03',
+        'success': '#236B38',
+        'on-success': '#FFFFFF',
+        'light-primary': '#3D2314',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#5E402F',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#A83900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCF',
+        'light-on-secondary-container': '#380D00',
+        'light-tertiary': '#534246',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F5DCE0',
+        'light-on-tertiary-container': '#25181B',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF6EC',
+        'light-on-background': '#250F03',
+        'light-surface': '#FDF6EC',
+        'light-surface-dim': '#EFE4D6',
+        'light-surface-bright': '#FFFBF5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF0E4',
+        'light-surface-container': '#F5E9DA',
+        'light-surface-container-high': '#EFE0CE',
+        'light-surface-container-highest': '#E8D7C3',
+        'light-on-surface': '#250F03',
+        'light-on-surface-variant': '#5E402F',
+        'light-outline': '#3D2314',
+        'light-outline-variant': '#D4C3BC',
+        'light-inverse-surface': '#3D2314',
+        'light-inverse-on-surface': '#FDF6EC',
+        'dark-primary': '#E9BDA7',
+        'dark-on-primary': '#2D1608',
+        'dark-primary-container': '#5E402F',
+        'dark-on-primary-container': '#FFEDE5',
+        'dark-secondary': '#FFB59A',
+        'dark-on-secondary': '#380D00',
+        'dark-secondary-container': '#802900',
+        'dark-on-secondary-container': '#FFDBCF',
+        'dark-tertiary': '#D8C1C5',
+        'dark-on-tertiary': '#25181B',
+        'dark-tertiary-container': '#3C2C30',
+        'dark-on-tertiary-container': '#F5DCE0',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A120E',
+        'dark-on-background': '#F5E9DA',
+        'dark-surface': '#1A120E',
+        'dark-surface-dim': '#140D0A',
+        'dark-surface-bright': '#342720',
+        'dark-surface-container-lowest': '#110B08',
+        'dark-surface-container-low': '#221813',
+        'dark-surface-container': '#2B1F19',
+        'dark-surface-container-high': '#362821',
+        'dark-surface-container-highest': '#42322A',
+        'dark-on-surface': '#F5E9DA',
+        'dark-on-surface-variant': '#D4C3BC',
+        'dark-outline': '#9D8E87',
+        'dark-outline-variant': '#50443F',
+        'dark-inverse-surface': '#F5E9DA',
+        'dark-inverse-on-surface': '#250F03',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Caprasimo"', 'sans-serif'],
+        'script': ['"Luxurious Script"', 'sans-serif'],
+        'headline': ['"Caprasimo"', 'sans-serif'],
+        'title': ['"Fraunces"', 'sans-serif'],
+        'body': ['"Fraunces"', 'sans-serif'],
+        'label': ['"Fraunces"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '58px', letterSpacing: '-1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '400' }],
+        'display-md': ['40px', { lineHeight: '44px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'script-accent': ['48px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '400' }],
+        'script-accent-mobile': ['32px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.75px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Caprasimo&amp;family=Fraunces:opsz,wght@9..144,400..700&amp;family=Luxurious+Script&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .print-shadow { box-shadow: 3px 3px 0 #3D2314; }
+    .print-shadow-sm { box-shadow: 2px 2px 0 #3D2314; }
+    .display-extrude { text-shadow: 2px 2px 0 #E8632B, 4px 4px 0 #3D2314; }
+    .oval-cameo { border-radius: 9999px; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Top Navigation Bar -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b-2 border-light-outline">
+      <div class="max-w-[1280px] mx-auto px-6 py-3 flex flex-wrap items-center justify-between gap-4">
+        <!-- Brand Lockup -->
+        <a href="../just-brew-menu/JustBrewMenu.html" class="flex items-center gap-3 group">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrArsy8GEj_XFASX1ylzC9eEQ71Z-a9JGlDIKsO-vFdUBAtIcMflj7MBRx7sxIoq9_Kd2MtgBHQveDSdSa-DEB7J0aFdBi5o1Viuu4-8enBDV1JJrxx4F5PTzPg_k91TPcuLxnJ7124ICrsDg2eGcTgjqtj6tWyzyCEjNODjNUfVKtuVGrESyOSb-yIeVXgjVTaWZaytQFMmR93d5OpmFqy9kZ_sxBzelcA9eO9r5RxE-gkHBPcvlwYqsl2G" alt="Just Brew stamp logo" class="w-11 h-11 rounded-full border-2 border-light-outline object-cover bg-light-surface-container-lowest" data-stitch-original-src="235b699060011b2c===../../uploads/vtf26ipjq5epnmaccgcxr_h3lkqtz2-5c7867.png">
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-surface leading-none" data-design-text-token="title-lg">Just Brew</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Coffee &amp; Snacks</span>
+          </div>
+        </a>
+
+        <!-- Center Navigation Links -->
+        <nav aria-label="Primary navigation" class="flex items-center gap-6">
+          <a href="../just-brew-menu/JustBrewMenu.html" aria-current="page" class="font-label text-label-lg text-light-on-surface border-b-2 border-accent pb-0.5" data-design-text-token="label-lg">Menu</a>
+          <a href="../just-brew-cart/JustBrewCart.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Cart</a>
+        </nav>
+
+        <!-- Order Mode Switcher & Cart Button -->
+        <div class="flex items-center gap-3">
+          <div role="tablist" aria-label="Order fulfillment mode" class="hidden sm:inline-flex items-center gap-1 p-1 rounded-full bg-light-surface-container border-2 border-light-outline">
+            <button role="tab" type="button" data-mode="Pickup" aria-selected="true" class="mode-tab inline-flex items-center gap-1 px-3 py-1 rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">storefront</span>
+              <span class="font-label text-label-md" data-design-text-token="label-md">Pickup</span>
+            </button>
+            <button role="tab" type="button" data-mode="Delivery" aria-selected="false" class="mode-tab inline-flex items-center gap-1 px-3 py-1 rounded-full text-light-on-surface hover:bg-blush transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">delivery_dining</span>
+              <span class="font-label text-label-md" data-design-text-token="label-md">Delivery</span>
+            </button>
+            <button role="tab" type="button" data-mode="Dine-in" aria-selected="false" class="mode-tab inline-flex items-center gap-1 px-3 py-1 rounded-full text-light-on-surface hover:bg-blush transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">table_restaurant</span>
+              <span class="font-label text-label-md" data-design-text-token="label-md">Dine-in</span>
+            </button>
+          </div>
+
+          <a href="../just-brew-cart/JustBrewCart.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent text-on-accent border-2 border-light-outline print-shadow-sm hover:bg-butter transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Cart</span>
+            <span id="header-cart-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center min-w-6 h-5 px-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums" data-design-text-token="label-sm">3</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main 71% / 29% Split Layout -->
+    <div class="flex-1 max-w-[1280px] w-full mx-auto grid grid-cols-1 lg:grid-cols-[71fr_29fr]">
+
+      <!-- Left 71% Editorial Menu Column -->
+      <main class="flex flex-col border-b-2 lg:border-b-0 lg:border-r-2 border-light-outline">
+
+        <!-- Hero Lockup Band (Seventies Swash Lockup) -->
+        <section class="bg-blush border-b-2 border-light-outline px-6 py-8 md:px-10 md:py-10">
+          <div class="grid grid-cols-1 md:grid-cols-[1.35fr_0.65fr] items-center gap-8">
+            <div class="flex flex-col items-start gap-4">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-butter text-on-butter border border-light-outline">
+                <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">Freshly Brewed • Honest INR Prices</span>
+              </div>
+
+              <!-- Cross-layered Swash Lockup -->
+              <div class="relative py-2">
+                <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface uppercase tracking-tight display-extrude text-balance" data-design-text-token="display-lg">
+                  HOT BREWS &amp; CRISPY BITES
+                </h1>
+                <p class="font-script text-script-accent-mobile md:text-script-accent text-light-secondary -mt-4 ml-4 select-none" data-design-text-token="script-accent">
+                  Just Brew Daily
+                </p>
+              </div>
+
+              <p class="font-body text-body-lg text-on-blush max-w-prose text-pretty" data-design-text-token="body-lg">
+                Grab pocket-friendly filter coffee, masala chai, grilled sandwiches, 7-inch pizzas, and Belgian waffles starting at ₹35. Ready in under 10 minutes.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-3 pt-1">
+                <a href="#menu-grid" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-light-primary text-light-on-primary border-2 border-light-outline print-shadow-sm hover:bg-accent hover:text-on-accent transition-colors duration-state-change">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Browse Full Menu</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_downward</span>
+                </a>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline text-light-on-surface">
+                  <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">Code BREW15 • ₹15 Off</span>
+                </span>
+              </div>
+            </div>
+
+            <!-- Double-Ringed Oval Cameo -->
+            <div class="flex justify-center">
+              <div class="p-2 rounded-full border-2 border-light-outline bg-butter print-shadow">
+                <div class="w-48 h-60 md:w-52 md:h-64 rounded-full border-2 border-light-outline overflow-hidden bg-light-surface-container-lowest">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDNzxbCBTbht3vUR4rMvm3AoAkp6uo_g5pCjw2BN7ioCOLCRjZjZGm2OzbZKKqWzRWCMoIEJmokApHOWlYV2gCV4evO-CpQeh7Bcsa1Jq7aRD0hnuK9Y2QM09MDZOW9j3yEne8ervdq68w1A8RLC5QwGhGyDwRC6IK2oG_bPLcAykMlLLRDJQMF7sQzVJT1Q4FrMObQsnDvZiI4ekDMQkMiu4dbK8CgKHS8_CG2sGH94j0zOS21mlUiBBA" alt="Frothy cappuccino with cocoa dust" class="w-full h-full object-cover" data-stitch-original-src="808363ef12776c10===../../images/menu_cappuccino.jpg">
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tangerine Marquee Strip -->
+        <div class="bg-accent text-on-accent border-b-2 border-light-outline px-6 py-2.5 overflow-hidden">
+          <div class="flex items-center justify-between gap-6 flex-wrap">
+            <span class="font-label text-label-md uppercase tracking-wider" data-design-text-token="label-md">Tea ₹35 • Black Coffee ₹45 • Coffee ₹49</span>
+            <span class="font-label text-label-md uppercase tracking-wider" data-design-text-token="label-md">Cappuccino ₹79 • Sandwich ₹89 • Waffles ₹119 • Pizza ₹149</span>
+          </div>
+        </div>
+
+        <!-- Menu Section -->
+        <section id="menu-grid" class="px-6 py-8 md:px-8 flex flex-col gap-6">
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Today&#39;s Menu</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">All 7 café favorites made fresh to order.</p>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" role="tablist" aria-label="Menu categories" class="inline-flex flex-wrap items-center gap-2">
+              <button role="tab" type="button" data-category="all" aria-selected="true" class="cat-tab px-4 py-2 rounded-full bg-light-primary text-light-on-primary border-2 border-light-outline transition-colors duration-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">All (7)</span>
+              </button>
+              <button role="tab" type="button" data-category="drinks" aria-selected="false" class="cat-tab px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border-2 border-light-outline hover:bg-blush transition-colors duration-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Coffee &amp; Tea</span>
+              </button>
+              <button role="tab" type="button" data-category="snacks" aria-selected="false" class="cat-tab px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border-2 border-light-outline hover:bg-blush transition-colors duration-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Snacks &amp; Waffles</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Menu Cards Grid -->
+          <div id="items-container" class="grid grid-cols-1 md:grid-cols-2 gap-5 items-stretch">
+
+            <!-- Item 1: Coffee -->
+            <article data-item-id="coffee" data-category="drinks" data-price="49" data-name="Classic Hot Coffee" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-card h-full bg-light-surface-container-lowest border-2 border-light-outline rounded-md p-4 flex flex-col justify-between gap-4 hover:shadow-[3px_3px_0px_#3D2314] transition-shadow duration-state-change">
+              <div class="flex gap-4">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBZAgjL0-4k5vw5q3ZT0cydHM7rBPZ_7Po9spcR9LqLVvwDwZEGzW2FtAQS-1JYzNmMZlkYROcuxomJW0_-l3oq3eMp2LyiJcadEmSRmSDV69DHNB9am-VZ-eo4Vs9sHGM9mBkY6kqZJU1s6N7tnLhi1vsTfNfGnSxC0miDe3EY-4rshoxISsCaEVt4OK2IsZZmauuPQaZLvbTs-P0wSdo3p-Mnqs8JqLYGtlbTgvV5gKswfl9H" alt="Classic Hot Coffee" class="w-24 h-24 rounded border-2 border-light-outline object-cover shrink-0" data-stitch-original-src="bed72ef0336c9623===../../images/menu_coffee.jpg">
+                <div class="flex flex-col gap-1 flex-1 min-w-0">
+                  <div class="flex items-center justify-between gap-2">
+                    <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" aria-label="Vegetarian" class="inline-flex items-center justify-center w-4 h-4 rounded-sm border border-success bg-light-surface-container-lowest shrink-0"><span class="w-2 h-2 rounded-full bg-success"></span></span>
+                    <span class="font-title text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">₹49</span>
+                  </div>
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Classic Hot Coffee</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Rich South Indian roast whipped with hot frothed milk.</p>
+                </div>
+              </div>
+              <footer class="flex items-center justify-between pt-3 border-t border-light-outline-variant">
+                <span class="font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">4 mins</span>
+                <div class="item-control"></div>
+              </footer>
+            </article>
+
+            <!-- Item 2: Cappuccino -->
+            <article data-item-id="cappuccino" data-category="drinks" data-price="79" data-name="Classic Cappuccino" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-card h-full bg-light-surface-container-lowest border-2 border-light-outline rounded-md p-4 flex flex-col justify-between gap-4 hover:shadow-[3px_3px_0px_#3D2314] transition-shadow duration-state-change">
+              <div class="flex gap-4">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDNzxbCBTbht3vUR4rMvm3AoAkp6uo_g5pCjw2BN7ioCOLCRjZjZGm2OzbZKKqWzRWCMoIEJmokApHOWlYV2gCV4evO-CpQeh7Bcsa1Jq7aRD0hnuK9Y2QM09MDZOW9j3yEne8ervdq68w1A8RLC5QwGhGyDwRC6IK2oG_bPLcAykMlLLRDJQMF7sQzVJT1Q4FrMObQsnDvZiI4ekDMQkMiu4dbK8CgKHS8_CG2sGH94j0zOS21mlUiBBA" alt="Classic Cappuccino" class="w-24 h-24 rounded border-2 border-light-outline object-cover shrink-0" data-stitch-original-src="808363ef12776c10===../../images/menu_cappuccino.jpg">
+                <div class="flex flex-col gap-1 flex-1 min-w-0">
+                  <div class="flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-2">
+                      <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" aria-label="Vegetarian" class="inline-flex items-center justify-center w-4 h-4 rounded-sm border border-success bg-light-surface-container-lowest shrink-0"><span class="w-2 h-2 rounded-full bg-success"></span></span>
+                      <span class="px-2 py-0.5 rounded-full bg-butter text-on-butter border border-light-outline font-label text-label-sm uppercase" data-design-text-token="label-sm">Bestseller</span>
+                    </div>
+                    <span class="font-title text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">₹79</span>
+                  </div>
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Classic Cappuccino</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Double espresso shot topped with silky foam and cocoa dust.</p>
+                </div>
+              </div>
+              <footer class="flex items-center justify-between pt-3 border-t border-light-outline-variant">
+                <span class="font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">5 mins</span>
+                <div class="item-control"></div>
+              </footer>
+            </article>
+
+            <!-- Item 3: Black Coffee -->
+            <article data-item-id="black-coffee" data-category="drinks" data-price="45" data-name="Bold Black Coffee" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-card h-full bg-light-surface-container-lowest border-2 border-light-outline rounded-md p-4 flex flex-col justify-between gap-4 hover:shadow-[3px_3px_0px_#3D2314] transition-shadow duration-state-change">
+              <div class="flex gap-4">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDgLDJ8USQ4dXrnuy3uwXnSYP6YCt75pTd1OPcJKaNdOeeYp6oc7oT6QODtcEFMddrgRtKVGMyAKAOj3OBzJSO1hdYqdjlJhVNp5R4a1BzuAXTGSydZVJz_uFpVt_e9pLJ-Jq-6fflQd8BLpuvAQ3vvc34oyk7_A7xVRxQQwIKN8PhJjnZuDJLQGveXXijOShJQ9eZ70AlfOnhjuQnQceSpJv_mgNCWpl1vn_y00JSx56dVOwyVGc3ckBPTUg" alt="Bold Black Coffee" class="w-24 h-24 rounded border-2 border-light-outline object-cover shrink-0" data-stitch-original-src="bc630de5c2d5afa4===../../images/menu_black_coffee.jpg">
+                <div class="flex flex-col gap-1 flex-1 min-w-0">
+                  <div class="flex items-center justify-between gap-2">
+                    <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" aria-label="Vegetarian" class="inline-flex items-center justify-center w-4 h-4 rounded-sm border border-success bg-light-surface-container-lowest shrink-0"><span class="w-2 h-2 rounded-full bg-success"></span></span>
+                    <span class="font-title text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">₹45</span>
+                  </div>
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Bold Black Coffee</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Clean, zero-sugar medium-dark roast brewed fresh.</p>
+                </div>
+              </div>
+              <footer class="flex items-center justify-between pt-3 border-t border-light-outline-variant">
+                <span class="font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">3 mins</span>
+                <div class="item-control"></div>
+              </footer>
+            </article>
+
+            <!-- Item 4: Tea -->
+            <article data-item-id="tea" data-category="drinks" data-price="35" data-name="Masala Chai Tea" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-card h-full bg-light-surface-container-lowest border-2 border-light-outline rounded-md p-4 flex flex-col justify-between gap-4 hover:shadow-[3px_3px_0px_#3D2314] transition-shadow duration-state-change">
+              <div class="flex gap-4">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOhU5TVyH60dn264c9D85fBC7lk6Fvz8Yezt60P6nqdH8dgeZmzNZs0Q42oyhG42KdNynZ8_px_cdNtYevbg25zFo6_C1WnolBGjbGuvFfmsg1Vf7N4X36mDdsrP7RjwsiPpVEYSD3ScELR-ZoXerdHDOD6epLox7VirfGFWUJxallGJs8EODdkXrV8lRKjuPb_8lr4WmY80uU3G6DvT1LKaxlPYDwJ-deI_A3aTF_eWc" alt="Masala Chai Tea" class="w-24 h-24 rounded border-2 border-light-outline object-cover shrink-0" data-stitch-original-src="7e9355d8604b18a3===../../images/menu_tea.jpg">
+                <div class="flex flex-col gap-1 flex-1 min-w-0">
+                  <div class="flex items-center justify-between gap-2">
+                    <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" aria-label="Vegetarian" class="inline-flex items-center justify-center w-4 h-4 rounded-sm border border-success bg-light-surface-container-lowest shrink-0"><span class="w-2 h-2 rounded-full bg-success"></span></span>
+                    <span class="font-title text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">₹35</span>
+                  </div>
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Masala Chai Tea</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Assam tea simmered with crushed ginger and cardamom.</p>
+                </div>
+              </div>
+              <footer class="flex items-center justify-between pt-3 border-t border-light-outline-variant">
+                <span class="font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">4 mins</span>
+                <div class="item-control"></div>
+              </footer>
+            </article>
+
+            <!-- Item 5: Sandwich -->
+            <article data-item-id="sandwich" data-category="snacks" data-price="89" data-name="Grilled Cheese Sandwich" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-card h-full bg-light-surface-container-lowest border-2 border-light-outline rounded-md p-4 flex flex-col justify-between gap-4 hover:shadow-[3px_3px_0px_#3D2314] transition-shadow duration-state-change">
+              <div class="flex gap-4">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDR8RL0nyGSFkyYtJ9fK74Yi0x7PwRFX-vw4bj4cvtPsYjhcUbt1unWiqhM_5er63S1V_GISoFr6XSfGlcRb6tph6Lv1xX_uMWCc8tj-QKDA7OI20aN9iDmh1REiIzKh8xAVhM9xLc3f9lwvKzFWlb3DrgmDTcBMqvJcoS8UzQ88kvwZWZWRKeRYEESLcHR59WbW_4Fpqk2z-92yMZtR19deQsqQG4EmatcBAT_KTWK3VBazdN_8gA" alt="Grilled Cheese Sandwich" class="w-24 h-24 rounded border-2 border-light-outline object-cover shrink-0" data-stitch-original-src="2dcfe2797ebd9dc8===../../images/menu_sandwich.jpg">
+                <div class="flex flex-col gap-1 flex-1 min-w-0">
+                  <div class="flex items-center justify-between gap-2">
+                    <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" aria-label="Vegetarian" class="inline-flex items-center justify-center w-4 h-4 rounded-sm border border-success bg-light-surface-container-lowest shrink-0"><span class="w-2 h-2 rounded-full bg-success"></span></span>
+                    <span class="font-title text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">₹89</span>
+                  </div>
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Grilled Cheese Sandwich</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Melted cheddar, bell peppers, and mint chutney on sourdough.</p>
+                </div>
+              </div>
+              <footer class="flex items-center justify-between pt-3 border-t border-light-outline-variant">
+                <span class="font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">7 mins</span>
+                <div class="item-control"></div>
+              </footer>
+            </article>
+
+            <!-- Item 6: Pizza -->
+            <article data-item-id="pizza" data-category="snacks" data-price="149" data-name="7&#34; Margherita Pizza" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-card h-full bg-light-surface-container-lowest border-2 border-light-outline rounded-md p-4 flex flex-col justify-between gap-4 hover:shadow-[3px_3px_0px_#3D2314] transition-shadow duration-state-change">
+              <div class="flex gap-4">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCXgQb3_Sshg9kLheNSloQg9WIvjhLAtWeNI_r0qelMFRLy04-hqXIM_CUyTNtqJVbWPzGUENhRGe2utGSZMM99-xV0TQBydCEv4h_GtzbwznbLzrenhM1_YYgCztRJSg2MjpH3tweSFlARJt6eN4VFyO86LjqeoDY4ETTu_rUkzPdbULN_SjBAXO7PD6gSBjJLPMvBk461U8MPbr5UceJQVYhVDzyZTaaNDPXaekjLxuWnPj4" alt="7 inch Margherita Pizza" class="w-24 h-24 rounded border-2 border-light-outline object-cover shrink-0" data-stitch-original-src="41e63b6c1f30c5cb===../../images/menu_pizza.jpg">
+                <div class="flex flex-col gap-1 flex-1 min-w-0">
+                  <div class="flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-2">
+                      <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" aria-label="Vegetarian" class="inline-flex items-center justify-center w-4 h-4 rounded-sm border border-success bg-light-surface-container-lowest shrink-0"><span class="w-2 h-2 rounded-full bg-success"></span></span>
+                      <span class="px-2 py-0.5 rounded-full bg-blush text-on-blush border border-light-outline font-label text-label-sm uppercase" data-design-text-token="label-sm">Fresh Baked</span>
+                    </div>
+                    <span class="font-title text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">₹149</span>
+                  </div>
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">7&#34; Margherita Pizza</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Hand-stretched thin crust, San Marzano sauce, and fresh basil.</p>
+                </div>
+              </div>
+              <footer class="flex items-center justify-between pt-3 border-t border-light-outline-variant">
+                <span class="font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">10 mins</span>
+                <div class="item-control"></div>
+              </footer>
+            </article>
+
+            <!-- Item 7: Waffles -->
+            <article data-item-id="waffles" data-category="snacks" data-price="119" data-name="Belgian Choco Waffle" data-component-id="card-featured" data-component-type="card" data-component-variant="action" class="menu-card h-full bg-light-surface-container-lowest border-2 border-light-outline rounded-md p-4 flex flex-col justify-between gap-4 hover:shadow-[3px_3px_0px_#3D2314] transition-shadow duration-state-change md:col-span-2">
+              <div class="flex gap-4 items-center">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB3nZ6hfu_KinEahFRySbn3RvWfWVgcOu_kBO2O2O-DBVXR-od223mgSzRvFIRvKALAkA0JEziYEHe33wrQLvC9xP3u03JbBL01d9OA9HLP44p2iAYqVNhnVfjxqu0LeZhdt3tcrD511D_pAH3i007zpxOobGI_OxrZHYthNsq_BXHV6YEMnBdqjHh9UfNkeUqRjhkgZj3bkf5jvf5YWBRGQ1B0LdTusKrYvQ2NznSuCJxGSgqF4g" alt="Belgian Choco Waffle" class="w-24 h-24 rounded border-2 border-light-outline object-cover shrink-0" data-stitch-original-src="90dd877c5156878c===../../images/menu_waffles.jpg">
+                <div class="flex flex-col gap-1 flex-1 min-w-0">
+                  <div class="flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-2">
+                      <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" aria-label="Vegetarian" class="inline-flex items-center justify-center w-4 h-4 rounded-sm border border-success bg-light-surface-container-lowest shrink-0"><span class="w-2 h-2 rounded-full bg-success"></span></span>
+                      <span class="px-2 py-0.5 rounded-full bg-butter text-on-butter border border-light-outline font-label text-label-sm uppercase" data-design-text-token="label-sm">Sweet Treat</span>
+                    </div>
+                    <span class="font-title text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">₹119</span>
+                  </div>
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Belgian Choco Waffle</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Warm, crisp golden Belgian waffle drizzled with rich dark chocolate ganache.</p>
+                </div>
+              </div>
+              <footer class="flex items-center justify-between pt-3 border-t border-light-outline-variant">
+                <span class="font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">8 mins</span>
+                <div class="item-control"></div>
+              </footer>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="mt-auto border-t-2 border-light-outline bg-light-surface-container-low px-6 py-5 flex flex-wrap items-center justify-between gap-4">
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Just Brew Café • Open Daily 8:00 AM – 11:00 PM</p>
+          <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">100% Vegetarian Kitchen • Prices inclusive of love</p>
+        </footer>
+      </main>
+
+      <!-- Right 29% Persistent Live Cart Rail -->
+      <aside class="bg-light-surface-container-low flex flex-col justify-between p-6 gap-6">
+        <div class="flex flex-col gap-5 sticky top-24">
+          <div class="flex items-center justify-between border-b-2 border-light-outline pb-3">
+            <div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Your Tray</h2>
+              <p id="rail-mode-label" class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Pickup • Ready in 10 mins</p>
+            </div>
+            <span class="material-symbols-outlined text-[24px] text-light-on-surface" aria-hidden="true">receipt_long</span>
+          </div>
+
+          <!-- Live Cart Items -->
+          <div id="rail-cart-items" class="flex flex-col gap-3"></div>
+
+          <!-- Bill Breakdown -->
+          <div class="border-t-2 border-light-outline pt-4 flex flex-col gap-2">
+            <div class="flex items-center justify-between text-body-md text-light-on-surface-variant">
+              <span data-design-text-token="body-md">Item Subtotal</span>
+              <span id="rail-subtotal" class="tabular-nums font-title" data-design-text-token="body-md">₹287</span>
+            </div>
+            <div class="flex items-center justify-between text-body-md text-light-on-surface-variant">
+              <span data-design-text-token="body-md">GST (5%)</span>
+              <span id="rail-gst" class="tabular-nums font-title" data-design-text-token="body-md">₹14</span>
+            </div>
+            <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant text-title-lg text-light-on-surface">
+              <span data-design-text-token="title-lg">Total</span>
+              <span id="rail-total" class="tabular-nums" data-design-text-token="title-lg">₹301</span>
+            </div>
+          </div>
+
+          <!-- Primary CTA -->
+          <a href="../just-brew-cart/JustBrewCart.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-light-primary text-light-on-primary border-2 border-light-outline print-shadow-sm hover:bg-accent hover:text-on-accent transition-colors duration-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Review Cart &amp; Checkout</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+
+          <!-- Mini Promo Note -->
+          <div class="p-3.5 rounded-md bg-butter border-2 border-light-outline">
+            <p class="font-label text-label-md text-on-butter" data-design-text-token="label-md">Student &amp; Regulars Perk</p>
+            <p class="font-body text-body-md text-on-butter" data-design-text-token="body-md">Apply code BREW15 in Cart for ₹15 off orders above ₹199.</p>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const initialCart = {
+        'cappuccino': { name: 'Classic Cappuccino', price: 79, qty: 1 },
+        'sandwich': { name: 'Grilled Cheese Sandwich', price: 89, qty: 1 },
+        'waffles': { name: 'Belgian Choco Waffle', price: 119, qty: 1 }
+      };
+
+      let cart = { ...initialCart };
+      let currentMode = 'Pickup';
+
+      const modeMessages = {
+        'Pickup': 'Pickup • Ready in 10 mins',
+        'Delivery': 'Delivery • 25–30 mins (₹0 fee)',
+        'Dine-in': 'Dine-in • Served to your table'
+      };
+
+      function saveCart() {
+        try {
+          localStorage.setItem('just_brew_cart', JSON.stringify(cart));
+          localStorage.setItem('just_brew_mode', currentMode);
+        } catch (e) {}
+      }
+
+      function renderControls() {
+        document.querySelectorAll('.menu-card').forEach(card => {
+          const id = card.dataset.itemId;
+          const name = card.dataset.name;
+          const price = parseInt(card.dataset.price, 10);
+          const container = card.querySelector('.item-control');
+          const qty = cart[id] ? cart[id].qty : 0;
+
+          if (qty === 0) {
+            container.innerHTML = `
+              <button type="button" data-action="add" data-id="${id}" data-name="${name}" data-price="${price}" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-light-primary text-light-on-primary border-2 border-light-outline hover:bg-accent hover:text-on-accent transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Add</span>
+              </button>
+            `;
+          } else {
+            container.innerHTML = `
+              <div class="inline-flex items-center gap-2 p-1 rounded-full bg-butter border-2 border-light-outline">
+                <button type="button" data-action="dec" data-id="${id}" aria-label="Decrease ${name}" class="w-7 h-7 rounded-full bg-light-surface-container-lowest border border-light-outline flex items-center justify-center hover:bg-blush">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">remove</span>
+                </button>
+                <span class="font-label text-label-lg px-1 tabular-nums" data-design-text-token="label-lg">${qty}</span>
+                <button type="button" data-action="inc" data-id="${id}" aria-label="Increase ${name}" class="w-7 h-7 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline flex items-center justify-center hover:bg-blush">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                </button>
+              </div>
+            `;
+          }
+        });
+      }
+
+      function renderRail() {
+        const listEl = document.getElementById('rail-cart-items');
+        const entries = Object.entries(cart).filter(([, item]) => item.qty > 0);
+        let totalCount = 0;
+        let subtotal = 0;
+
+        if (entries.length === 0) {
+          listEl.innerHTML = `<p class="font-body text-body-md text-light-on-surface-variant py-4 text-center" data-design-text-token="body-md">Your tray is empty. Add a brew or snack to start.</p>`;
+        } else {
+          listEl.innerHTML = entries.map(([id, item]) => {
+            totalCount += item.qty;
+            subtotal += item.price * item.qty;
+            return `
+              <div class="flex items-center justify-between gap-2 bg-light-surface-container-lowest border border-light-outline rounded p-3">
+                <div class="min-w-0">
+                  <p class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">${item.name}</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">${item.qty} × ₹${item.price}</p>
+                </div>
+                <span class="font-title text-title-md text-light-on-surface tabular-nums shrink-0" data-design-text-token="title-md">₹${item.price * item.qty}</span>
+              </div>
+            `;
+          }).join('');
+        }
+
+        const gst = Math.round(subtotal * 0.05);
+        const total = subtotal + gst;
+        document.getElementById('header-cart-count').textContent = totalCount;
+        document.getElementById('rail-subtotal').textContent = '₹' + subtotal;
+        document.getElementById('rail-gst').textContent = '₹' + gst;
+        document.getElementById('rail-total').textContent = '₹' + total;
+        saveCart();
+      }
+
+      document.getElementById('items-container').addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-action]');
+        if (!btn) return;
+        const { action, id, name, price } = btn.dataset;
+        if (action === 'add') {
+          cart[id] = { name, price: parseInt(price, 10), qty: 1 };
+        } else if (action === 'inc') {
+          cart[id].qty += 1;
+        } else if (action === 'dec') {
+          cart[id].qty -= 1;
+          if (cart[id].qty <= 0) delete cart[id];
+        }
+        renderControls();
+        renderRail();
+      });
+
+      document.querySelectorAll('.cat-tab').forEach(tab => {
+        tab.addEventListener('click', () => {
+          const cat = tab.dataset.category;
+          document.querySelectorAll('.cat-tab').forEach(t => {
+            const active = t === tab;
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            t.className = active
+              ? 'cat-tab px-4 py-2 rounded-full bg-light-primary text-light-on-primary border-2 border-light-outline transition-colors duration-state-change'
+              : 'cat-tab px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border-2 border-light-outline hover:bg-blush transition-colors duration-state-change';
+          });
+          document.querySelectorAll('.menu-card').forEach(card => {
+            card.hidden = !(cat === 'all' || card.dataset.category === cat);
+          });
+        });
+      });
+
+      document.querySelectorAll('.mode-tab').forEach(tab => {
+        tab.addEventListener('click', () => {
+          currentMode = tab.dataset.mode;
+          document.querySelectorAll('.mode-tab').forEach(t => {
+            const active = t === tab;
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            t.className = active
+              ? 'mode-tab inline-flex items-center gap-1 px-3 py-1 rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change'
+              : 'mode-tab inline-flex items-center gap-1 px-3 py-1 rounded-full text-light-on-surface hover:bg-blush transition-colors duration-state-change';
+          });
+          document.getElementById('rail-mode-label').textContent = modeMessages[currentMode];
+          saveCart();
+        });
+      });
+
+      renderControls();
+      renderRail();
+    })();
+  </script>
+
+
+</body></html>

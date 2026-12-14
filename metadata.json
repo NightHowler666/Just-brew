@@ -1,0 +1,6 @@
+{
+  "name": "Just Brew — Coffee & Snacks",
+  "description": "Order freshly brewed filter coffee, masala chai, grilled sandwiches, 7-inch pizzas, and Belgian waffles for pickup, delivery, or dine-in.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
